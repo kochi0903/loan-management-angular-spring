@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.angular/
+target/
+backend/data/
+.tools/
+frontend/playwright-report/
+frontend/test-results/
+.planning/
+.AGENTS.md
