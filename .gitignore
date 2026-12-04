@@ -6,3 +6,4 @@ backend/data/
 .tools/
 frontend/playwright-report/
 frontend/test-results/
+.planning/
